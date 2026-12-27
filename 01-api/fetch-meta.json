@@ -1,0 +1,85 @@
+{
+  "source": {
+    "host": "GitHub",
+    "repository": "anthropics/rattle",
+    "pull_request": 27,
+    "canonical_url": "https://github.com/anthropics/rattle/pull/27",
+    "api_url": "https://api.github.com/repos/anthropics/rattle/pulls/27"
+  },
+  "fetched_at_utc": "2026-12-27T04:25:01.659Z",
+  "fetched_at_beijing": "2026-12-27 12:25:01 +08:00",
+  "authentication": "GitHub OAuth access token (authenticated, read-only)",
+  "api_versions": {
+    "rest": "2022-11-28",
+    "header": "X-GitHub-Api-Version: 2022-11-28"
+  },
+  "serialization": "Raw JSON exactly as returned by the GitHub REST API. List files are the in-order concatenation of all pages requested with per_page=100 (page=1..last). No fields were added, removed or rewritten.",
+  "files": [
+    {
+      "file": "pull-request.json",
+      "endpoint": "GET /repos/anthropics/rattle/pulls/27",
+      "query": null,
+      "top_level": "object",
+      "items": 1
+    },
+    {
+      "file": "issue.json",
+      "endpoint": "GET /repos/anthropics/rattle/issues/27",
+      "query": null,
+      "top_level": "object",
+      "items": 1
+    },
+    {
+      "file": "issue-comments.json",
+      "endpoint": "GET /repos/anthropics/rattle/issues/27/comments",
+      "query": {
+        "per_page": 100,
+        "pages_fetched": 19
+      },
+      "top_level": "array",
+      "items": 1877
+    },
+    {
+      "file": "reviews.json",
+      "endpoint": "GET /repos/anthropics/rattle/pulls/27/reviews",
+      "query": {
+        "per_page": 100,
+        "pages_fetched": 31
+      },
+      "top_level": "array",
+      "items": 3040
+    },
+    {
+      "file": "review-comments.json",
+      "endpoint": "GET /repos/anthropics/rattle/pulls/27/comments",
+      "query": {
+        "per_page": 100,
+        "pages_fetched": 1
+      },
+      "top_level": "array",
+      "items": 67
+    },
+    {
+      "file": "commits.json",
+      "endpoint": "GET /repos/anthropics/rattle/pulls/27/commits",
+      "query": {
+        "per_page": 100,
+        "pages_fetched": 1
+      },
+      "top_level": "array",
+      "items": 1
+    }
+  ],
+  "snapshot_counts": {
+    "pr_state": "closed",
+    "pr_merged": false,
+    "issue_comments": 1877,
+    "reviews": 3040,
+    "review_comments": 67,
+    "commits": 1,
+    "reactions_total": 19549,
+    "changed_files": 59151,
+    "additions": 0,
+    "deletions": 13271239
+  }
+}
